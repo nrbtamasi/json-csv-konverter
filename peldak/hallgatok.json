@@ -1,0 +1,38 @@
+[
+  {
+    "nev": "Kiss Anna",
+    "neptun": "ABC123",
+    "kor": 21,
+    "atlag": 4.50,
+    "aktiv": true,
+    "megjegyzes": "Szereti a \"fordítóprogramokat\", a C-t és a Pythont",
+    "cim": {
+      "varos": "Pécs",
+      "iranyitoszam": "7621"
+    },
+    "nyelvek": ["Python", "C"]
+  },
+  {
+    "nev": "Nagy Béla",
+    "neptun": "XYZ789",
+    "kor": 23,
+    "atlag": 3.8,
+    "aktiv": false,
+    "megjegyzes": null,
+    "cim": {
+      "varos": "Győr",
+      "iranyitoszam": "9021"
+    },
+    "nyelvek": ["Java"]
+  },
+  {
+    "nev": "Tóth Csilla",
+    "neptun": "QWE456",
+    "kor": 20,
+    "atlag": 4.9,
+    "aktiv": true,
+    "megjegyzes": "",
+    "cim": {},
+    "nyelvek": []
+  }
+]
